@@ -1,7 +1,75 @@
 [
-  { "id": 1, "name": "Laptop Pro", "category": "Electronics", "price": 2499 },
-  { "id": 2, "name": "Noise Cancelling Headphones", "category": "Electronics", "price": 399 },
-  { "id": 3, "name": "Ultra‑Wide Monitor", "category": "Electronics", "price": 999 },
-  { "id": 4, "name": "Ergonomic Chair", "category": "Furniture", "price": 799 },
-  { "id": 5, "name": "Standing Desk", "category": "Furniture", "price": 1199 }
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "category": "Electronics",
+    "price": 2499
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 3,
+    "name": "Ultra‑Wide Monitor",
+    "category": "Electronics",
+    "price": 999
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 799
+  },
+  {
+    "id": 5,
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 1199
+  },
+  {
+    "id": 6,
+    "name": "test",
+    "category": "test",
+    "price": 123
+  },
+  {
+    "id": 7,
+    "name": "test",
+    "category": "test",
+    "price": 3
+  },
+  {
+    "id": 8,
+    "name": "A",
+    "category": "A",
+    "price": 1199
+  },
+  {
+    "id": 9,
+    "name": "B",
+    "category": "B",
+    "price": 3
+  },
+  {
+    "id": 10,
+    "name": "C",
+    "category": "C",
+    "price": 3
+  },
+  {
+    "id": 11,
+    "name": "D",
+    "category": "D",
+    "price": 3
+  },
+  {
+    "id": 12,
+    "name": "E",
+    "category": "E",
+    "price": 3
+  }
+  
 ]

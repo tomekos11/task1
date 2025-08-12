@@ -5,14 +5,14 @@ const killPort = require('kill-port');
 const path = require('path');
 const itemsRouter = require('./routes/items');
 const statsRouter = require('./routes/stats');
-const { initRuntimeConfig } = require('./config/runtimeConfig');
+// const { initRuntimeConfig } = require('./config/runtimeConfig');
 require('dotenv').config();
 
 const app = express();
 const PORT = parseInt(process.env.PORT, 10) || 4001;
 
 // Middleware
-app.use(cors({ origin: `http://localhost:${PORT}` }));
+app.use(cors({ origin: process.env.FRONTEND_URL }));
 app.use(express.json());
 app.use(morgan('dev'));
 
@@ -29,7 +29,7 @@ if (process.env.NODE_ENV === 'production') {
 }
 
 const startServer = (port) => {
-    initRuntimeConfig();
+    // initRuntimeConfig();
     const server = app.listen(port, () => {
         console.log(`Backend running on http://localhost:${port}`);
     });
